@@ -1,0 +1,3 @@
+﻿顺序,候选池,兜底,必需因子,最终因子集
+注册顺序（|ICIR| 降序）,BP+Reversal+LowVol+Accrual,True,LowVol,BP+LowVol
+反转顺序（|ICIR| 升序）,BP+Reversal+Accrual+Liquidity,True,Accrual,Accrual+BP
